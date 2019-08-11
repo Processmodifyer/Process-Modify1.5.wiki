@@ -22,3 +22,17 @@ Ranges:
 9E900-A0000: Polygons of Huge Maps Like Inside Castle
 
 A0000-D0000: Most Likey to Crash or Freeze the game
+
+Examples:
+
+96B9F0
+
+951B70
+
+952810
+
+95CCE0
+
+9DE670
+
+9DA980
